@@ -1,0 +1,5 @@
+scapy
+fastapi
+uvicorn
+websockets
+colorama
